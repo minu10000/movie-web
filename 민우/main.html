@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나만의 영화</title>
+    <link rel="stylesheet" href="css/styles.css"> <!-- CSS 파일 링크 -->
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <div class="logo-title">
+    <div class="logo">
+        <img src="image/movie.jpg" alt="나만의 영화로고"> <!-- 로고 이미지의 경로를 지정하세요 -->
+    </div>
+    <h1 class="title">나만의 영화</h1> <!-- 제목 추가 -->
+    </div>
+</div>
+</header>
+<nav>
+    <a href="review.html">리뷰</a>
+    <a href="booking.html">예매</a>
+    <a href="movie-info.html">영화정보</a>
+    <a href="event.html">이벤트</a>
+    <a href="signup.html">회원가입</a> <!-- 회원가입 페이지 링크 추가 -->
+    <a href="login.html">로그인</a> <!-- 로그인 페이지 링크 추가 -->
+</nav>
+
+<div class="search-container"> <!-- 검색 기능 위치 -->
+    <input type="text" id="search-input" placeholder="영화 제목 검색">
+    <button id="search-button">검색</button>
+
+<div class="slider">
+    <div class="slides">
+        <div class="slide">
+            <div class="overlay">
+                <h2 class="overlay-text">Best movie</h2>
+            </div>
+            <img src="image/dark.jpg" alt="베트맨">
+        </div>
+        <div class="slide">
+            <div class="overlay">
+                <h2 class="overlay-text">Best movie</h2>
+                </div>
+            <img src="image/baba.jpg" alt="조커">
+        </div>
+        <div class="slide">
+            <div class="overlay">
+                <h2 class="overlay-text">Best movie</h2>
+            </div>
+            <img src="image/japen.jpg" alt="로건">
+        </div>
+        <!-- 추가 슬라이드 -->
+    </div>
+    <button class="arrow arrow-left" onclick="showPreviousSlide()" aria-label="이전 슬라이드">&#10094;</button>
+    <button class="arrow arrow-right" onclick="showNextSlide()" aria-label="다음 슬라이드">&#10095;</button>
+</div>
+
+
+<div class="movie-list">
+    <h2>나만의 예매할 영화 목록</h2>
+    <div class="movie-slider">
+        <button class="arrow arrow-left" onclick="moveSlide(-1)">&#10094;</button>
+        <div class="movie-cards">
+            <div class="movie-card">
+                <img src="image/Venom.jpg" alt="베놈: 렛 데어 비 카니지">
+                <div class="movie-info">
+                    <h3>베놈: 렛 데어 비 카니지</h3>
+                    <button class="book-button" onclick="location.href='booking.html'">예매하기</button>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="image/Whethering With You.jpg" alt="날씨의 아이">
+                <div class="movie-info">
+                    <h3>날씨의 아이</h3>
+                    <button class="book-button" onclick="location.href='booking.html'">예매하기</button>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="image/black and white chef.jpg" alt="흑백 요리사">
+                <div class="movie-info">
+                    <h3>흑백 요리사</h3>
+                    <button class="book-button" onclick="location.href='booking.html'">예매하기</button>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="image/my HERO ACADEMIA movie.jpg" alt="나의 히어로 아카데미아 더 무비: 유어 넥스트">
+                <div class="movie-info">
+                    <h3>나의 히어로 아카데미아 더 무비: 유어 넥스트</h3>
+                    <button class="book-button" onclick="location.href='booking.html'">예매하기</button>
+                </div>
+            </div>
+                    <div class="movie-card"> <!-- 새로운 카드 추가 -->
+                        <img src="image/SQUIDGAME.jpg" alt="오징어게임2">
+                        <div class="movie-info">
+                            <h3>오징어게임2</h3>
+                            <button class="book-button" onclick="location.href='booking.html'">예매하기</button>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="image/Suzume.jpg" alt="스즈메의 문단속">
+                <div class="movie-info">
+                    <h3>스즈메의 문단속</h3>
+                    <button class="book-button" onclick="location.href='booking.html'">예매하기</button>
+                </div>
+              </div>
+
+             <div class="movie-card">
+              <img src="image/your name.jpg" alt="너의 이름은">
+              <div class="movie-info">
+                  <h3>너의 이름은</h3>
+                  <button class="book-button" onclick="location.href='booking.html'">예매하기</button>
+              </div>
+        </div>
+
+        <div class="movie-card">
+            <img src="image/baba.jpg" alt="조커">
+            <div class="movie-info">
+                <h3>조커</h3>
+                <button class="book-button" onclick="location.href='booking.html'">예매하기</button>
+            </div>
+        </div>
+
+        <div class="movie-card">
+            <img src="image/dark.jpg" alt="베트맨">
+            <div class="movie-info">
+                <h3>베트맨</h3>
+                <button class="book-button" onclick="location.href='booking.html'">예매하기</button>
+</div>
+</div>
+
+<div class="movie-card">
+    <img src="image/japen.jpg" alt="울버린">
+    <div class="movie-info">
+        <h3>로건</h3>
+        <button class="book-button" onclick="location.href='booking.html'">예매하기</button>
+</div>
+</div>
+
+<div class="movie-card">
+    <img src="image/qqqq.jpg" alt="하이큐">
+    <div class="movie-info">
+        <h3>하이큐</h3>
+        <button class="book-button" onclick="location.href='booking.html'">예매하기</button>
+</div>
+</div>
+
+        </div>
+
+        <button class="arrow arrow-right" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+</div>
+
+<div class="event-slider">
+    <h2>이벤트 광고</h2>
+    <div class="event-slides">
+        <div class="event-slide">
+            <img src="image/Global Movie.jpg" alt="이벤트 1">
+        </div>
+        <div class="event-slide">
+            <img src="image/EV CINEMA.jpg" alt="이벤트 2" class=".large">
+        </div>
+        <div class="event-slide">
+            <img src="image/luck.jpg" alt="이벤트 3">
+        </div>
+    </div>
+    <button class="arrow arrow-left" onclick="moveEventSlide(-1)">&#10094;</button>
+    <button class="arrow arrow-right" onclick="moveEventSlide(1)">&#10095;</button>
+</div>
+<footer>
+    <p>&copy;나만의 영화</p>
+</footer>
+
+<script src="script/script.js"></script> <!-- JavaScript 파일 링크 -->
+</body>
+</html>

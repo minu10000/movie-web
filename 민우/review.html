@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>영화 추천 또는 리뷰</title>
+    <link rel="stylesheet" href="css/review.css"> <!-- CSS 파일 링크 -->
+</head>
+<body>
+
+<header>
+    <h1>영화 추천 또는 리뷰</h1>
+</header>
+
+<div class="review-page">
+    <h2>리뷰 작성하기</h2>
+    <input type="text" id="nickname-input" placeholder="닉네임을 입력하세요" />
+    
+    <textarea id="review-input" placeholder="리뷰를 작성하세요..." rows="4"></textarea>
+    
+    <label>
+  <input type="checkbox" id="spoiler-checkbox">스포일러 포함
+    </label>
+    
+    <<div class="form-group">
+        <label for="rating">평점:</label>
+        <div class="rating" id="rating">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+        </div>
+        <input type="hidden" id="rating-value" name="rating-value" value="1"> <!-- 선택된 평점을 저장 -->
+    </div>
+    
+
+    <button id="submit-review">리뷰 제출</button>
+    <div id="review-list"></div> <!-- 리뷰 목록을 표시할 영역 -->
+</div>
+
+
+<footer>
+    <p>&copy; 나만의 영화</p>
+</footer>
+
+<script src="script/review.js"></script> <!-- JavaScript 파일 링크 -->
+</body>
+</html>

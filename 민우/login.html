@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로그인 - 나만의 영화</title>
+    <link rel="stylesheet" href="css/login.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> <!-- jQuery 로드 -->
+    <script src="script/login.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>로그인</h1>
+        <p>영화의 세계에 다시 오신 것을 환영합니다!</p>
+    </header>
+
+    <div class="form-container">
+        <form id="login-form">
+            <div class="input-group">
+                <label for="email">이메일:</label>
+                <input type="email" id="email" name="email" placeholder="이메일" required>
+            </div>
+            <div class="input-group">
+                <label for="password">비밀번호:</label>
+                <input type="password" id="password" name="password" placeholder="비밀번호" required>
+                <button type="button" id="toggle-password">비밀번호 보기</button>
+            </div>
+            <button type="submit" class="submit-btn">로그인</button>
+            <p class="terms">아직 회원이 아니신가요? <a href="signup.html">회원가입 하세요!</a></p>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 나만의 영화</p>
+    </footer>
+</div>
+
+<script>
+    $(document).ready(function() {
+        // 비밀번호 표시/숨기기 기능
+        $('#toggle-password').click(function() {
+            const passwordField = $('#password');
+            const type = passwordField.attr('type') === 'password' ? 'text' : 'password';
+            passwordField.attr('type', type);
+            $(this).text(type === 'password' ? '비밀번호 보기' : '비밀번호 숨기기');
+        });
+
+        // 폼 제출 이벤트
+        $('#login-form').on('submit', function(event) {
+            event.preventDefault();
+            const email = $('#email').val();
+            const password = $('#password').val();
+
+            // 간단한 유효성 검사
+            if (!email || !password) {
+                alert('이메일과 비밀번호를 입력해 주세요.');
+                return;
+            }
+
+            // 로그인 처리 로직 (AJAX 요청 등)
+            // 현재는 성공 메시지를 표시하고 메인 페이지로 이동
+            alert('로그인 성공!'); // 실제 로직으로 바꿔야 합니다.
+            
+            // 메인 페이지로 리디렉션
+            window.location.href = 'main.html'; // 메인 페이지 URL
+        });
+    });
+</script>
+</body>
+</html>

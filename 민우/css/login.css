@@ -1,0 +1,95 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* 연한 회색 */
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9); /* 반투명 흰색 */
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2rem;
+    color: #e63946; /* 메가박스 색상 */
+}
+
+.form-container {
+    margin: 0 auto;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc; /* 기본 경계선 색상 */
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    color: #333;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #e63946; /* 포커스 시 색상 */
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #e63946; /* 메가박스 색상 */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s; /* 변형 효과 추가 */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* 버튼 그림자 */
+}
+
+button:hover {
+    background-color: #d62839; /* 호버 색상 */
+    transform: translateY(-2px); /* 호버 시 약간 위로 이동 */
+}
+
+.terms {
+    text-align: center;
+    font-size: 0.9em;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+    color: #333;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 90%; /* 모바일 화면에서의 너비 */
+    }
+
+    h1 {
+        font-size: 1.5rem; /* 작은 화면에서 제목 크기 조정 */
+    }
+}

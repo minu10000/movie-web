@@ -1,0 +1,320 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #000000; /* 첫 번째 색상을 검정색으로 변경 */
+    color: white;
+    padding: 20px; /* 상하 패딩 */
+    display: flex;
+    justify-content: center; /* 가운데 정렬 */
+    align-items: center; /* 수직 정렬 */
+}
+
+.header-content {
+    display: flex;
+    align-items: center; /* 수직 정렬 */
+    text-align: center; /* 텍스트 가운데 정렬 */
+}
+
+.logo-title {
+    display: flex;
+    align-items: center; /* 로고와 제목을 수직으로 정렬 */
+}
+
+.logo {
+    margin-right: 10px; /* 로고와 제목 간의 간격 */
+}
+
+.logo img {
+    max-width: 150px; /* 로고 최대 너비를 150px로 설정 */
+    height: auto; /* 비율 유지 */
+}
+
+.title {
+    font-size: 48px; /* 제목 크기를 48px로 설정 */
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #000000; /* 두 번째 색상도 검정색으로 변경 */
+    padding: 10px 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #FFFFFF; /* 호버 색상을 하얀색으로 변경 */
+    color: #000000; /* 텍스트 색상을 검정색으로 변경 */
+}
+
+.slider {
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+    margin: 20px auto;
+    height: 300px; /* 슬라이드 높이를 설정 */
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease;
+    height: 100%; /* 슬라이드 높이를 부모에 맞춤 */
+}
+
+.slide {
+    min-width: 100%; /* 각 슬라이드의 너비를 100%로 설정 */
+    height: 100%; /* 슬라이드 높이 설정 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative; /* 자식 요소의 절대 위치를 위한 상대 위치 설정 */
+}
+
+img {
+    width: auto; /* 이미지의 너비를 자동으로 설정하여 비율 유지 */
+    max-height: 100%; /* 최대 높이를 슬라이드 높이에 맞춤 */
+    object-fit: cover; /* 비율을 유지하며 컨테이너에 맞춤 */
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.7);
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.arrow-left {
+    left: 10px;
+}
+
+.arrow-right {
+    right: 10px;
+}
+
+footer {
+    background-color: orange; /* 푸터 색상도 검정색으로 변경 */
+    color: black;
+    text-align: center; /* 가운데 정렬 */
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.overlay {
+    position: absolute; /* 슬라이드의 절대 위치 */
+    top: -59px; /* 위쪽으로 약간 올림 */
+    left: 10px; /* 왼쪽 정렬 */
+    padding: 10px; /* 패딩 추가 */
+}
+
+.overlay-text {
+    color: black; /* 텍스트 색상 */
+    font-size: 50px; /* 텍스트 크기 설정 */
+    text-align: left; /* 왼쪽 정렬 */
+}
+
+
+.movie-list {
+    background-color: #e0f7fa; /* 영화 목록 배경색 */
+    padding: 20px; /* 패딩 추가 */
+    margin: 20px auto; /* 위쪽과 아래쪽 여백 추가 */
+    max-width: 1200px; /* 최대 너비 설정 */
+    border-radius: 8px; /* 모서리 둥글게 */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* 그림자 추가 */
+}
+
+.movie-slider {
+    display: flex; /* 가로 방향으로 나열 */
+    align-items: center; /* 수직 중앙 정렬 */
+    position: relative; /* 자식 요소의 절대 위치를 위한 상대 위치 설정 */
+    overflow: hidden; /* 오버플로우 숨기기 */
+    margin: 20px auto; /* 가운데 정렬 */
+}
+
+.movie-cards {
+    display: flex; /* 가로 방향으로 나열 */
+    transition: transform 0.5s ease; /* 슬라이드 전환 애니메이션 */
+}
+
+.movie-card {
+    min-width: 200px; /* 카드 최소 너비 설정 */
+    height: 450px; /* 카드 높이 설정 */
+    margin: 10px; /* 카드 간의 여백 */
+    text-align: center; /* 가운데 정렬 */
+    background-color: #fff; /* 카드 배경색 */
+    border-radius: 8px; /* 카드 모서리 둥글게 */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* 카드 그림자 */
+    overflow: hidden; /* 오버플로우 숨기기 */
+}
+
+.movie-card img {
+    width: 100%; /* 이미지 너비를 카드에 맞춤 */
+    height: 350px; /* 이미지 높이 설정 */
+    object-fit: cover; /* 이미지 비율 유지하며 크기 맞춤 */
+}
+
+.movie-info {
+    padding: 10px; /* 패딩 추가 */
+    display: flex; /* 플렉스 박스 사용 */
+    flex-direction: column; /* 세로 방향으로 정렬 */
+    justify-content: flex-start ; /* 간격을 균등하게 나누기 */
+    height: 100%; /* 전체 카드 높이에 맞춤 */
+}
+
+.movie-info h3 {
+    font-size: 16px; /* 제목 글자 크기 조정 */
+    margin: 0; /* 기본 여백 제거 */
+    overflow: hidden; /* 제목이 길 경우 잘리도록 설정 */
+    text-overflow: ellipsis; /* 잘린 부분에 ... 표시 */
+    white-space: nowrap; /* 줄 바꿈 방지 */
+}
+
+.book-button {
+    background-color: #007BFF; /* 버튼 배경색 */
+    color: white; /* 버튼 텍스트 색상 */
+    border: none; /* 테두리 제거 */
+    border-radius: 5px; /* 모서리 둥글게 */
+    padding: 12px 15px; /* 패딩 추가 */
+    cursor: pointer; /* 포인터 커서 */
+    transition: background-color 0.3s; /* 호버 시 배경색 변화 효과 */
+    margin-top: 10px; /* 버튼과 제목 간의 간격 추가 */
+    width: 100%; /* 버튼 너비를 카드에 맞춤 */
+}
+
+.book-button:hover {
+    background-color: #0056b3; /* 호버 시 색상 변화 */
+}
+
+.arrow {
+    background-color: rgba(255, 255, 255, 0.7);
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+    position: absolute; /* 절대 위치 */
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.arrow-left {
+    left: 10px;
+}
+
+.arrow-right {
+    right: 10px;
+}
+
+
+.search-container {
+    text-align: center;
+    margin: 20px 0;
+    padding: 10px; /* 여백 추가 */
+    background-color: #f8f9fa; /* 배경색 추가 */
+    border-radius: 8px; /* 모서리 둥글게 */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* 그림자 효과 */
+}
+
+#search-input {
+    padding: 10px;
+    width: 60%; /* 너비 조정 */
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px; /* 폰트 크기 증가 */
+    transition: border-color 0.3s; /* 포커스 시 애니메이션 효과 */
+}
+
+#search-input:focus {
+    border-color: #e63946; /* 포커스 시 테두리 색상 변경 */
+    outline: none; /* 기본 아웃라인 제거 */
+}
+
+#search-button {
+    padding: 10px 15px; /* 좌우 여백 추가 */
+    background-color: #e63946; /* 버튼 배경색 */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+    font-size: 16px; /* 폰트 크기 증가 */
+    transition: background-color 0.3s; /* 배경색 애니메이션 */
+}
+
+#search-button:hover {
+    background-color: #d62839; /* 호버 시 색상 변화 */
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.event-slider {
+    position: relative;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.event-slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out; /* 슬라이드 전환 애니메이션 */
+}
+
+.event-slide {
+    min-width: 100%; /* 슬라이드가 전체 너비를 차지하도록 설정 */
+}
+
+.event-slide img {
+    width: 20%; /* 이미지 너비를 80%로 조정 */
+    height: auto; /* 비율 유지 */
+    margin: 0 auto; /* 가운데 정렬 */
+    display: block; /* 블록 요소로 설정하여 가운데 정렬 */
+}
+
+.event-slide img .large {
+    width: 10000000000000000000%; /* 두 번째 사진의 크기를 80%로 조정 */
+}
+
+.arrow-left, .arrow-right {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 10; /* 버튼이 슬라이드 위에 있도록 설정 */
+}
+
+.arrow-left {
+    left: 10px; /* 왼쪽 화살표 위치 */
+}
+
+.arrow-right {
+    right: 10px; /* 오른쪽 화살표 위치 */
+}

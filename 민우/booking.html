@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>영화 예매</title>
+    <link rel="stylesheet" href="css/booking.css"> <!-- CSS 파일 링크 -->
+</head>
+<body>
+
+<header>
+    <h1>영화 예매</h1>
+</header>
+
+<div class="booking-page">
+    <h2>영화 선택하기</h2>
+    <select id="movie-select">
+        <option value="">영화를 선택하세요</option>
+        <option value="베놈: 렛 데어 비 카니지">베놈: 렛 데어 비 카니지</option>
+        <option value="날씨의 아이">날씨의 아이</option>
+        <option value="흑백 요리사">흑백 요리사</option>
+        <option value="나의 히어로 아카데미아 더 무비: 유어 넥스트">나의 히어로 아카데미아 더 무비: 유어 넥스트</option>
+        <option value="오징어게임2">오징어게임2</option>
+        <option value="스즈메의 문단속">스즈메의 문단속</option>
+        <option value="너의 이름은">너의 이름은</option>
+        <option value="조커">조커</option>
+        <option value="베트맨">베트맨</option>
+        <option value="울버린">울버린</option>
+        <option value="하이큐">하이큐</option>
+    </select>
+
+    <h2>장소 선택하기</h2>
+    <select id="location-select">
+        <option value="">장소를 선택하세요</option>
+        <option value="메가박스">메가박스</option>
+        <option value="CGV">CGV</option>
+        <option value="롯데시네마">롯데시네마</option>
+        <option value="넷플릭스">넷플릭스</option>
+    </select>
+
+    <h2>상영관 선택하기</h2>
+    <select id="theater-select">
+        <option value="">상영관을 선택하세요</option>
+        <option value="상영관 1">상영관 1</option>
+        <option value="상영관 2">상영관 2</option>
+        <option value="상영관 3">상영관 3</option>
+        <option value="상영관 4">상영관 4</option>
+        <option value="상영관 5">상영관 5</option>
+        <option value="상영관 6">상영관 6</option>
+        <option value="상영관 7">상영관 7</option>
+        <option value="상영관 8">상영관 8</option>
+        <option value="상영관 9">상영관 9</option>
+        <option value="상영관 10">상영관 10</option>
+        <option value="상영관 11">상영관 11</option>
+        <option value="상영관 12">상영관 12</option>
+        <option value="상영관 13">상영관 13</option>
+        <option value="상영관 14">상영관 14</option>
+        <option value="상영관 15">상영관 15</option>
+    </select>
+
+    <h2>상영 시간 선택하기</h2>
+    <select id="time-select">
+        <option value="">상영 시간을 선택하세요</option>
+        <option value="14:00">14:00</option>
+        <option value="16:00">16:00</option>
+        <option value="18:00">18:00</option>
+        <option value="20:00">20:00</option>
+        <option value="12:00">12:00</option>
+        <option value="15:30">15:30</option>
+        <option value="17:30">17:30</option>
+        <option value="19:30">19:30</option>
+        <option value="21:30">21:30</option>
+        <option value="22:00">22:00</option>
+    </select>
+
+    <div id="selected-seats-count" style="margin-top: 20px; font-size: 18px; color: #333;">
+        선택한 좌석 수: 0
+    </div>
+
+    <h2>좌석 선택하기</h2>
+    <div id="seat-selection">
+        <div class="seat" data-seat="A1">A1</div>
+        <div class="seat" data-seat="A2">A2</div>
+        <div class="seat" data-seat="A3">A3</div>
+        <div class="seat" data-seat="A4">A4</div>
+        <div class="seat" data-seat="A5">A5</div>
+        <div class="seat" data-seat="A6">A6</div>
+        <div class="seat" data-seat="A7">A7</div>
+        <div class="seat" data-seat="A8">A8</div>
+        <div class="seat" data-seat="A9">A9</div>
+        <div class="seat" data-seat="A10">A10</div>
+        <div class="seat" data-seat="B1">B1</div>
+        <div class="seat" data-seat="B2">B2</div>
+        <div class="seat" data-seat="B3">B3</div>
+        <div class="seat" data-seat="B4">B4</div>
+        <div class="seat" data-seat="B5">B5</div>
+        <div class="seat" data-seat="B6">B6</div>
+        <div class="seat" data-seat="B7">B7</div>
+        <div class="seat" data-seat="B8">B8</div>
+        <div class="seat" data-seat="B9">B9</div>
+        <div class="seat" data-seat="B10">B10</div>
+        <div class="seat" data-seat="C1">C1</div>
+        <div class="seat" data-seat="C2">C2</div>
+        <div class="seat" data-seat="C3">C3</div>
+        <div class="seat" data-seat="C4">C4</div>
+        <div class="seat" data-seat="C5">C5</div>
+        <div class="seat" data-seat="C6">C6</div>
+        <div class="seat" data-seat="C7">C7</div>
+        <div class="seat" data-seat="C8">C8</div>
+        <div class="seat" data-seat="C9">C9</div>
+        <div class="seat" data-seat="C10">C10</div>
+    </div>
+
+    <button id="confirm-booking">예매하기</button>
+    <div id="booking-confirmation" style="display:none;"></div>
+</div>
+
+<footer>
+    <p>&copy; 나만의 영화 예매 시스템</p>
+</footer>
+
+<script src="script/booking.js"></script> <!-- JavaScript 파일 링크 -->
+</body>
+</html>

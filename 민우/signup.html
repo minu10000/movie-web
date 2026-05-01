@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입 - 나만의 영화</title>
+    <link rel="stylesheet" href="css/signup.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> <!-- jQuery 로드 -->
+    <script src="script/signup.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>회원가입</h1>
+        <p>영화의 세계에 오신 것을 환영합니다!</p>
+    </header>
+
+    <div class="form-container">
+        <form id="signup-form">
+            <div class="input-group">
+                <label for="username">사용자 이름:</label>
+                <input type="text" id="username" name="username" placeholder="이름" required>
+            </div>
+            <div class="input-group">
+                <label for="email">이메일:</label>
+                <input type="email" id="email" name="email" placeholder="이메일" required>
+                <span id="email-message" class="message"></span>
+            </div>
+            <div class="input-group">
+                <label for="password">비밀번호:</label>
+                <input type="password" id="password" name="password" placeholder="비밀번호" required>
+                <span id="password-strength" class="message"></span>
+                <button type="button" id="toggle-password">비밀번호 보기</button>
+            </div>
+            <button type="submit" class="submit-btn">가입하기</button>
+            <p class="terms">가입 후 로그인 해주시기 바랍니다.</p>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 나만의 영화</p>
+    </footer>
+</div>
+
+<script>
+$(document).ready(function() {
+    // 비밀번호 표시/숨기기 기능
+    $('#toggle-password').click(function() {
+        const passwordField = $('#password');
+        const type = passwordField.attr('type') === 'password' ? 'text' : 'password';
+        passwordField.attr('type', type);
+        $(this).text(type === 'password' ? '비밀번호 보기' : '비밀번호 숨기기');
+    });
+
+    // 비밀번호 강도 확인
+    $('#password').on('input', function() {
+        const password = $(this).val();
+        let strength = '약함';
+        if (password.length >= 8) {
+            strength = '보통';
+        }
+        if (password.match(/[A-Z]/) && password.match(/[0-9]/) && password.length >= 10) {
+            strength = '강함';
+        }
+        $('#password-strength').text(`비밀번호 강도: ${strength}`).css('color', strength === '강함' ? 'green' : 'red');
+    });
+
+    // 이메일 유효성 검사
+    $('#email').on('input', function() {
+        const email = $(this).val();
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (emailRegex.test(email)) {
+            $('#email-message').text('유효한 이메일입니다.').css('color', 'green');
+        } else {
+            $('#email-message').text('유효하지 않은 이메일입니다.').css('color', 'red');
+        }
+    });
+
+    // 폼 제출 이벤트
+    $('#signup-form').on('submit', function(event) {
+        event.preventDefault();
+        
+        // 회원가입 성공 메시지
+        alert('회원가입이 완료되었습니다! 나만의 영화에 오신걸 환영합니다.');
+        
+        // 로그인 페이지로 리디렉션
+        window.location.href = 'login.html'; // 로그인 페이지 URL
+    });
+});
+</script>
+
+</body>
+</html>
